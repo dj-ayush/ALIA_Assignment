@@ -1,0 +1,106 @@
+# 🎬 AI Video Task Manager (Core Python Script)
+
+A simple Python-based task management system to track video tutorial workflows and automate reminder escalation.
+
+---
+
+## 🚀 Features
+
+- Task creation with due dates
+- Multi-stage workflow tracking:
+  - AI Image Creation
+  - Image Voice-over
+  - Screen Recording
+  - Screen Voice-over
+  - Video Editing
+- Progress tracking for each task
+- Reminder escalation system:
+  - Email Reminder (overdue)
+  - WhatsApp Reminder (> 2 days delay)
+  - IVR Call (> 5 days delay)
+- Interactive CLI mode
+- Sample demo for quick testing
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- datetime module
+- CLI (Command Line Interface)
+
+---
+
+## 📂 Project Structure
+
+```
+core_task.py
+```
+
+---
+
+## ▶️ How to Run
+
+### 1. Run the script
+
+```bash
+python core_task.py
+```
+
+---
+
+## 🎯 Modes Available
+
+### 1. Sample Demo
+- Automatically runs predefined tasks
+- Shows reminder logic in action
+
+### 2. Interactive Mode
+- Create your own tasks
+- Complete stages
+- Track progress
+- Check reminders
+
+---
+
+## 📊 Reminder Logic
+
+- If task is overdue → Email Reminder
+- If delay > 2 days → WhatsApp Reminder
+- If delay > 5 days → IVR Call
+
+---
+
+## 💡 Example Output
+
+```
+TASK IS OVERDUE by 3 day(s)!
+
+REMINDER ESCALATION:
+→ Send Email Reminder
+→ Send WhatsApp Reminder
+```
+
+---
+
+## 🎯 Purpose
+
+This project demonstrates:
+- Core Python logic
+- Date handling
+- Conditional logic
+- Workflow tracking system
+
+---
+
+## 📌 Note
+
+- No frameworks used
+- No database used
+- Pure Python implementation for logic demonstration
+
+---
+
+## 👨‍💻 Author
+
+Ayush Gupta
