@@ -1,0 +1,53 @@
+**Title: What is Artificial Intelligence?**
+
+**Introduction**
+Hello everyone.
+In this lesson, we will learn what Artificial Intelligence is.
+Artificial Intelligence, or AI, is a technology that allows machines to think and learn like humans.
+Let’s understand this step by step.
+
+---
+
+**Step 1: Understanding Intelligence**
+First, think about human intelligence.
+Humans can learn from experience, solve problems, and make decisions.
+For example, we recognize faces, understand language, and learn new skills.
+
+---
+
+**Step 2: What is Artificial Intelligence?**
+Now, Artificial Intelligence means giving similar abilities to machines.
+It allows computers to perform tasks that normally require human thinking.
+These tasks include learning, reasoning, and problem-solving.
+
+---
+
+**Step 3: How AI Works**
+AI works by using data and algorithms.
+Data is the information given to the machine.
+Algorithms are step-by-step instructions that help the machine learn from that data.
+Over time, the machine improves its performance.
+
+---
+
+**Step 4: Examples of AI**
+You use AI in daily life.
+Voice assistants like Siri or Google Assistant use AI.
+Recommendation systems on YouTube or Netflix also use AI.
+Even self-driving cars are powered by AI.
+
+---
+
+**Step 5: Why AI is Important**
+AI helps make tasks faster and easier.
+It can handle large amounts of data quickly.
+It is used in healthcare, education, business, and many other fields.
+
+---
+
+**Conclusion**
+To summarize, Artificial Intelligence is the ability of machines to think and learn like humans.
+It uses data and algorithms to perform tasks intelligently.
+AI is already part of our daily lives and will continue to grow in the future.
+
+Thank you for watching.
